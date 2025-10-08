@@ -26,29 +26,6 @@
 
 ---
 
-# 🚀 Projects
-- 🔹 **Smart Home IoT System** – ESP32, Firebase, DHT11, MQ2  
-  → Real-time temperature & gas monitoring + mobile alert system  
-- 🔹 **VAR & Moroccan Football Data Analysis** – Python, Pandas, Matplotlib  
-  → Impact of VAR on performance & game time  
-- 🔹 **Website Generator** – React.js, Node.js  
-  → Dynamic customization: menus, sliders, logos, contact forms  
-- 🔹 **Educational App (Android)** – Java, SQLite, XML  
-  → Manage modules, grades, and generate PDF bulletins  
-- 🔹 **Green Shield Robot** – Arduino, AI, Sensors  
-  → Fire detection robot (3rd prize at Robovation Challenge 2025)
-
----
-
-# 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdessamadHnioua&theme=radical&border=false&layout=compact" height="150">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdessamadHnioua&theme=radical&border=false&show_icons=true&count_private=true" height="150">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdessamadHnioua&theme=radical&hide_border=false" height="150">
-</p>
-
----
-
 # 🏆 GitHub Trophies
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=AbdessamadHnioua&theme=radical&no-frame=false&no-bg=true&margin-w=4">
